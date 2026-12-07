@@ -1,8 +1,8 @@
 import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
-  ArrowDown, ArrowRight, ArrowUpRight, Menu, X, Search, Instagram,
-  MapPin, Phone, MessageCircle, Sparkles, Play, ChevronLeft, ChevronRight
+  ArrowDown, ArrowRight, ArrowUpRight, Menu, X, Instagram,
+  MapPin, Phone, MessageCircle, Sparkles, Play
 } from 'lucide-react'
 
 const wa = 'https://wa.me/919032070000?text=Hello%20Chhaganlal%20Jewels%2C%20I%27d%20like%20to%20enquire%20about%20your%20collection.'
