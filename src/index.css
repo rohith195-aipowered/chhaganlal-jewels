@@ -211,3 +211,22 @@
  .featured-info>a.product-enquire{font-size:9px;min-height:32px}
  .signature-tile .tile-text{left:10%!important;right:36px!important}
 }
+
+/* Make WhatsApp actions unmistakable and visible on small screens */
+.whatsapp-float{display:grid!important;place-items:center!important;background:#25D366!important;color:#fff!important;width:54px!important;height:54px!important;border-radius:50%!important;z-index:100!important}
+.whatsapp-float svg{display:block!important;width:29px!important;height:29px!important;fill:none!important}
+.featured-info>a.product-enquire{
+ display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:center!important;
+ width:100%!important;min-height:42px!important;padding:10px 12px!important;
+ border-radius:4px!important;background:#176B4B!important;border:1px solid #176B4B!important;
+ color:#fff!important;text-decoration:none!important;font:600 12px/1.2 'DM Sans',sans-serif!important;
+ letter-spacing:.01em!important;white-space:nowrap!important;box-shadow:0 2px 5px rgba(23,107,75,.15)
+}
+.featured-info>a.product-enquire svg{display:block!important;width:16px!important;height:16px!important;flex:0 0 16px!important}
+.featured-info>a.product-enquire:hover{background:#10583d!important}
+@media(max-width:640px){
+ .whatsapp-float{width:48px!important;height:48px!important;right:13px!important;bottom:13px!important}
+ .whatsapp-float svg{width:26px!important;height:26px!important}
+ .featured-info>a.product-enquire{font-size:10px!important;min-height:38px!important;padding:8px 6px!important;gap:5px!important}
+ .featured-info>a.product-enquire svg{width:14px!important;height:14px!important;flex-basis:14px!important}
+}
