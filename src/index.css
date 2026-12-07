@@ -195,3 +195,19 @@
  .legacy-copy p,.visit-copy p,.feature-copy p{font-size:11px}
 }
 @media(max-width:380px){.featured-image{height:135px}.featured-info h3{font-size:13px}}
+
+/* Final requested first-impression fixes */
+.signature-tile:after{background:linear-gradient(90deg,rgba(18,8,5,.84) 0%,rgba(18,8,5,.62) 58%,rgba(18,8,5,.24) 100%)!important}
+.signature-tile .tile-text{left:12%!important;right:42px!important}
+.signature-tile .tile-text small,.signature-tile .tile-text h3{text-shadow:0 1px 7px rgba(0,0,0,.8)}
+.featured-info{align-items:flex-start;flex-direction:column}
+.featured-info>div{width:100%}
+.featured-info>a.product-enquire{display:inline-flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:34px;padding:7px 9px;border-radius:3px;background:#1c6b4d;border:1px solid #1c6b4d;color:#fff;font:600 10px 'DM Sans',sans-serif;white-space:nowrap}
+.featured-info>a.product-enquire svg{width:13px;height:13px;flex:0 0 auto}
+.whatsapp-float{background:#25d366!important;color:#fff!important;border:2px solid #fff3;box-shadow:0 4px 14px rgba(0,0,0,.22)!important}
+.whatsapp-float svg{width:25px!important;height:25px!important;fill:currentColor}
+@media(max-width:640px){
+ .featured-info{gap:9px}
+ .featured-info>a.product-enquire{font-size:9px;min-height:32px}
+ .signature-tile .tile-text{left:10%!important;right:36px!important}
+}
