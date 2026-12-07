@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowRight, ArrowUpRight, Menu, X, MessageCircle, MapPin, Instagram, Gem, Flower2, Award, Tag, Search, Heart } from 'lucide-react'
 
@@ -13,6 +13,16 @@ const signature = [
 function Brand(){return <a className="brand" href="#home"><span className="brand-symbol" aria-hidden="true">⌁</span><span className="brand-name">Chhaganlal Jewels<small>BY MUKESH</small></span></a>}
 export default function App(){
  const [menu,setMenu]=useState(false)
+ useEffect(()=>{
+  const footer=document.querySelector('.footer')
+  const floatingButton=document.querySelector('.whatsapp-float')
+  if(!footer||!floatingButton||typeof IntersectionObserver==='undefined') return
+  const observer=new IntersectionObserver(([entry])=>{
+   floatingButton.classList.toggle('whatsapp-footer-hidden',entry.isIntersecting)
+  },{threshold:0.08})
+  observer.observe(footer)
+  return ()=>observer.disconnect()
+ },[])
  return <main>
   <header className="header">
    <button className="menu-toggle" onClick={()=>setMenu(!menu)} aria-label="Toggle menu">{menu?<X/>:<Menu/>}</button>
