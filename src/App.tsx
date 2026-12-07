@@ -54,7 +54,7 @@ function App() {
     </header>
 
     <section className="hero" id="home">
-      <video className="hero-video" autoPlay muted loop playsInline poster="/images/hero-poster.jpg">
+      <video className="hero-video" autoPlay muted loop playsInline poster="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1800&q=85">
         <source src="/videos/hero-film.mp4" type="video/mp4" />
       </video>
       <div className="hero-shade" />
@@ -100,7 +100,7 @@ function App() {
 
     <section className="showroom" id="showroom">
       <div className="showroom-media">
-        <video autoPlay muted loop playsInline poster="/images/showroom-poster.jpg">
+        <video autoPlay muted loop playsInline poster="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1800&q=85">
           <source src="/videos/showroom-film.mp4" type="video/mp4"/>
         </video>
         <button className="play-button" onClick={() => setShowVideo(true)} aria-label="Play showroom film"><Play fill="currentColor" size={19}/></button>
