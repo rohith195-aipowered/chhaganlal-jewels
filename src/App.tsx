@@ -10,7 +10,7 @@ const signature = [
   { name: 'Customised Jewellery', image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=90', label: 'MADE FOR YOU' },
   { name: 'Bridal Collection', image: 'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=90', label: 'YOUR BIG DAY' },
 ]
-function Brand(){return <a className="brand" href="#home"><span className="brand-symbol">◜</span><span className="brand-name">Chhaganlal Jewels<small>BY MUKESH</small></span></a>}
+function Brand(){return <a className="brand" href="#home"><span className="brand-symbol" aria-hidden="true">⌁</span><span className="brand-name">Chhaganlal Jewels<small>BY MUKESH</small></span></a>}
 export default function App(){
  const [menu,setMenu]=useState(false)
  return <main>
@@ -20,12 +20,12 @@ export default function App(){
    <nav className={menu?'nav nav-open':'nav'}>
     <a className="active" href="#home" onClick={()=>setMenu(false)}>Home</a><a href="#collections" onClick={()=>setMenu(false)}>Collections <span>⌄</span></a><a href="#signature" onClick={()=>setMenu(false)}>Customised</a><a href="#legacy" onClick={()=>setMenu(false)}>Our Legacy</a><a href="#visit" onClick={()=>setMenu(false)}>Visit Us</a>
    </nav>
-   <div className="header-tools"><Search/><Heart/></div>
+   <div className="header-tools"><a href="#collections" aria-label="Browse collections"><Search/></a><a href={WHATSAPP} target="_blank" rel="noreferrer" aria-label="Ask about favourite designs"><Heart/></a></div>
    <a className="header-cta" href={WHATSAPP} target="_blank" rel="noreferrer"><MessageCircle/> Enquire on WhatsApp</a>
   </header>
 
   <section className="hero" id="home">
-   <div className="hero-media"><video autoPlay muted loop playsInline poster="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1600&q=90"><source src="/videos/hero-film.mp4" type="video/mp4"/></video><div className="hero-media-shade"/></div>
+   <div className="hero-media"><video autoPlay muted loop playsInline preload="metadata" poster="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1600&q=90"><source src="/videos/hero-film.mp4" type="video/mp4"/></video><div className="hero-media-shade"/></div>
    <div className="hero-content">
     <p className="since">SINCE 1956 <i/></p>
     <h1>A Legacy of<br/>Timeless Jewellery</h1>
